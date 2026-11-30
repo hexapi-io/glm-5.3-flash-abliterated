@@ -1,3 +1,5 @@
+![GLM 5.3 Flash Abliterated API cover](cover.jpg)
+
 # GLM 5.3 Flash Abliterated API on HEX
 
 GLM 5.3 Flash Abliterated API on HEX. OpenAI-compatible text requests, token pricing, and an OpenCode quickstart for coding tasks.
